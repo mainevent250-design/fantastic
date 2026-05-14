@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gallery - Fantastic Hotel</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#ece3e3;
+    }
+
+    /* ================= HEADER ================= */
+
+    header{
+      width:100%;
+      background:#22008a;
+      padding:25px 8%;
+    }
+
+    .logo{
+      text-align:center;
+      color:white;
+      font-size:22px;
+      font-weight:bold;
+      margin-bottom:25px;
+    }
+
+    .logo span{
+      color:orange;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav{
+      display:flex;
+      justify-content:center;
+
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+
+      padding:10px 20px;
+      font-size:20px;
+    }
+
+    nav a:hover{
+      background:#00aaff;
+    }
+
+    /* ================= GALLERY ================= */
+
+    .gallery-section{
+      width:100%;
+      background:white;
+      padding:30px 5%;
+    }
+
+    .gallery-title{
+      text-align:center;
+      font-size:70px;
+      color:#22008a;
+      margin-bottom:30px;
+    }
+
+    /* ================= IMAGE GRID ================= */
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:5px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:260px;
+      object-fit:cover;
+      transition:0.4s;
+      cursor:pointer;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.03);
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:900px){
+
+      .gallery{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .gallery-title{
+        font-size:45px;
+      }
+
+      nav{
+        gap:15px;
+      }
+
+      nav a{
+        font-size:16px;
+        padding:8px 14px;
+      }
+
+    }
+
+    @media(max-width:600px){
+
+      .gallery{
+        grid-template-columns:1fr;
+      }
+
+    }
+  .footer{
+    color: #ece3e3;
+    background: black;
+    padding:23px;
+    font: size 18px;
+    text-align: center;
+  }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span>
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+<a href="HOME PAGE.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="about us .html">About us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="Gallery.html">Gallery</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="rooms.html">Room</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="contact us.html">Contact us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="reservation.html">Reservation</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+    </nav>
+
+  </header>
+
+  <!-- GALLERY SECTION -->
+
+  <section class="gallery-section">
+
+    <h1 class="gallery-title">
+      Our Gallery
+    </h1>
+
+    <!-- GALLERY IMAGES -->
+
+    <div class="gallery">
+
+      <img src="9.jpg" alt="Hotel Room">
+
+      <img src="10.png" alt="Hotel Room">
+
+      <img src="9.png" alt="Swimming Pool">
+
+      <img src="4.png" alt="Restaurant">
+
+      <img src="5.png" alt="Food">
+
+      <img src="6.png" alt="Pool">
+
+    </div>
+
+  </section>
+
+<footer class="footer">
+  <p>&copy;Copy Right FANTASTIC Hotel.All Reserved</p>
+</footer>
+
+
+
+</body>
+</html>

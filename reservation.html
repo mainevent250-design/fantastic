@@ -1,0 +1,206 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reservation</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+/* Header */
+header {
+    background: #0b1f4b;
+    color: white;
+    text-align:left;
+    padding: 15px;
+
+}
+
+header span {
+    color: orange;
+}
+
+/* Navbar */
+
+
+.navbar a {
+      text-align: center;
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    position: relative;
+  
+}
+
+/* Hover line */
+.navbar a {
+      text-align: center;
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+
+.navbar a:hover{
+    background:orange;
+}
+
+/* Title */
+.title {
+    margin: 20px;
+    text-align: center;
+}
+
+/* Layout */
+.reservation {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* Boxes */
+.box {
+    background: white;
+    padding: 20px;
+    border: 2px solid #0b1f4b;
+    border-radius: 25px;
+    width: 270px;
+}
+
+.box h3 {
+    background: #0b1f4b;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Form */
+.box label {
+    display: block;
+    margin-top: 10px;
+}
+
+.box input,
+.box select {
+    width: 70%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.radio {
+    margin-top: 5px;
+}
+
+/* Bottom */
+.bottom {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    background: #0b1f4b;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+}
+.footer{
+    color: #ece3e3;
+    background: black;
+    padding:23px;
+    font: size 18px;
+    text-align: center;
+  }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h2>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h2>
+
+    <nav class="navbar">
+<a href="HOME PAGE.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="about us .html">About us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="Gallery.html">Gallery</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="rooms.html">Room</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="contact us.html">Contact us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="reservation.html">Reservation</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </nav>
+</header>
+
+<h2 class="title">RESERVATION</h2>
+
+<section class="reservation">
+
+    <!-- Personal Info -->
+    <div class="box">
+        <h3>PERSONAL INFORMATION</h3>
+
+        <label>Title</label>
+        <select></select>
+
+        <label>First Name</label>
+        <input type="text">
+
+        <label>Last Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="email">
+
+        <label>Nationality</label>
+        <div class="radio">
+            <input type="radio" name="nation"> Rwanda
+            <input type="radio" name="nation"> Not
+        </div>
+
+        <label>Passport Country</label>
+        <select></select>
+
+        <label>Phone Number</label>
+        <input type="text">
+    </div>
+
+    <!-- Reservation Info -->
+    <div class="box">
+        <h3>RESERVATION INFORMATION</h3>
+
+        <label>Type of Room</label>
+        <select></select>
+
+        <label>Bedding Type</label>
+        <select></select>
+
+        <label>No of Rooms</label>
+        <input type="number">
+
+        <label>Meal Type</label>
+        <select></select>
+
+        <label>Check-In</label>
+        <input type="date">
+
+        <label>Check-Out</label>
+        <input type="date">
+    </div>
+
+</section>
+
+<div class="bottom">
+    <label>Payment Mode</label><input type="mode"><select></select>
+    <br><br>
+    <a href="HOME PAGE.html">
+    <button>Submit</button>
+    </a>
+</div>
+<footer class="footer">
+  <p>&copy;Copy Right FANTASTIC Hotel.All Reserved</p>
+</footer>
+</body>
+</html>

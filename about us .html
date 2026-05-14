@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us - Fantastic Hotel</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#e9dede;
+    }
+
+    /* ================= HEADER ================= */
+
+    header{
+      width:100%;
+      background:#22008a;
+      padding:25px 8%;
+    }
+
+    .logo{
+      text-align:center;
+      color:white;
+      font-size:22px;
+      margin-bottom:25px;
+      font-weight:bold;
+    }
+
+    .logo span{
+      color:orange;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:50px;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-size:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:orange;
+    }
+
+    /* ================= ABOUT SECTION ================= */
+
+    .about{
+      width:100%;
+      background:#bfc1bf;
+      padding:40px 8%;
+    }
+
+    .about h1{
+      text-align:center;
+      font-size:60px;
+      margin-bottom:10px;
+    }
+
+    .about-text{
+      text-align:center;
+      font-size:22px;
+      max-width:900px;
+      margin:auto;
+      margin-bottom:30px;
+    }
+
+    .service-title{
+      text-align:center;
+      color:white;
+      font-size:40px;
+      margin-bottom:30px;
+      font-weight:bold;
+    }
+
+    /* ================= SERVICES ================= */
+
+    .services{
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:30px;
+      margin-bottom:40px;
+    }
+
+    .service-box{
+      flex:1;
+      min-width:300px;
+    }
+
+    .service-box h3{
+      margin-bottom:20px;
+      font-size:28px;
+    }
+
+    .service-box p{
+      font-size:22px;
+      margin-bottom:15px;
+    }
+
+    /* ================= IMAGE ================= */
+
+    .about-image img{
+      width:100%;
+      height:420px;
+      object-fit:cover;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:900px){
+
+      .about h1{
+        font-size:40px;
+      }
+
+      .about-text{
+        font-size:18px;
+      }
+
+      nav{
+        gap:20px;
+      }
+
+      nav a{
+        font-size:18px;
+      }
+
+      .service-box h3{
+        font-size:24px;
+      }
+
+      .service-box p{
+        font-size:18px;
+      }
+
+    }
+
+      .footer{
+    color: #ece3e3;
+    background: black;
+    padding:23px;
+    font: size 18px;
+    text-align: center;
+  }
+
+  </style>
+
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+      FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span>
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+<a href="HOME PAGE.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="about us .html">About us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="Gallery.html">Gallery</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="rooms.html">Room</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="contact us.html">Contact us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="reservation.html">Reservation</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </nav>
+
+  </header>
+
+  <!-- ABOUT SECTION -->
+
+  <section class="about">
+
+    <h1>About us</h1>
+
+    <p class="about-text">
+      “My Hotel, Rooms, Delicious breakfast, foods and beverages pool,
+      for themselves and show my guest everything he needs to know”
+    </p>
+
+    <div class="service-title">
+      Our services
+    </div>
+
+    <!-- SERVICES -->
+
+    <div class="services">
+
+      <div class="service-box">
+
+        <h3>24 Hours Restaurant</h3>
+
+        <p>✔ 24 hours room service</p>
+
+        <p>✔ 24-hour Concierge service</p>
+
+      </div>
+
+      <div class="service-box">
+
+        <h3>Stay First, Pay After!</h3>
+
+        <p>✔ Decorated room</p>
+
+        <p>✔ Proper air conditioned</p>
+
+      </div>
+
+    </div>
+
+    <!-- IMAGE -->
+
+    <div class="about-image">
+
+      <!-- SHYIRAMO IYI FOTO -->
+
+      <img src="d13.png" alt="Hotel Image">
+
+    </div>
+
+  </section>
+<footer class="footer">
+  <p>&copy;Copy Right FANTASTIC Hotel.All Reserved</p>
+</footer>
+</body>
+</html>
